@@ -1,9 +1,9 @@
 {
   "update": {
     "enable": true,
-    "version": "2.3",
+    "version": "8",
     "title": "New Update Available",
-    "message": "Fix Radiant Kits Effect 🔥",
+    "message": "Fix Skin Effects 🔥",
     "force_update": true,
     "update_button": "UPDATE",
     "update_link": "https://play.google.com/store/apps/details?id=com.beasthub.ultra",
