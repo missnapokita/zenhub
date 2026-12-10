@@ -1,9 +1,9 @@
 {
   "update": {
     "enable": true,
-    "version": "8",
+    "version": "9",
     "title": "New Update Available",
-    "message": "Fix Skin Effects 🔥",
+    "message": "Fix Skin Apply Error",
     "force_update": true,
     "update_button": "UPDATE",
     "update_link": "https://play.google.com/store/apps/details?id=com.beasthub.ultra",
